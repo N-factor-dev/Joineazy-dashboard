@@ -35,7 +35,7 @@ export default function StudentView({ user, store }) {
             <li key={a.id} className={`card ${overdue ? 'border-l-4 border-l-red-500' : submitted ? 'border-l-4 border-l-emerald-500' : 'border-l-4 border-l-amber-400'}`}>
               <h2 className="font-semibold">{a.title}</h2>
               <p className="my-1 text-slate-600">{a.description}</p>
-              <p className="text-sm">Due {a.due}</p>
+              <p className="text-sm">Due {new Date(a.due + 'T00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
               <p className={`mt-2 inline-block rounded-full px-3 py-1 text-sm font-medium ${submitted ? 'bg-emerald-100 text-emerald-800' : overdue ? 'bg-red-100 text-red-800' : 'bg-amber-100 text-amber-800'}`}>
                 {submitted ? 'Submitted' : overdue ? 'Overdue, not submitted' : 'Not submitted'}
               </p>

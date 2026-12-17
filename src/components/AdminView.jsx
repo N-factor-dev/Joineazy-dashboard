@@ -27,7 +27,7 @@ export default function AdminView({ user, store }) {
           <li key={a.id} className="card">
             <h2 className="font-semibold">{a.title}</h2>
             <p className="my-1 text-slate-600">{a.description}</p>
-            <p className="mb-3 text-sm">Due {a.due} · <a className="underline" href={a.link} target="_blank" rel="noreferrer">Drive link</a></p>
+            <p className="mb-3 text-sm">Due {new Date(a.due + 'T00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })} · <a className="underline" href={a.link} target="_blank" rel="noreferrer">Drive link</a></p>
             <ProgressBar done={a.assignedTo.filter((id) => a.submitted[id]).length} total={a.assignedTo.length} />
             <ul className="my-3 divide-y text-sm">
               {a.assignedTo.map((id) => (
