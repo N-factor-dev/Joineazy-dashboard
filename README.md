@@ -1,4 +1,13 @@
 # Assignment & Review Dashboard
+Live demo: https://nitin-joineazy-dashboard-2vcx.netlify.app
+
+## Features
+- Student and Professor roles with a mock login
+- Two-step submission confirmation and progress tracking
+- Create, edit, delete and assign assignments to all or selected students
+- Per-student status and class completion progress bars
+- Status filter and overdue highlighting
+- Responsive layout, data saved in localStorage
 
 ## Setup
 Needs Node 18+. Run `npm install`, then `npm run dev`. Build with `npm run build`.
